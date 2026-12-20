@@ -10,9 +10,13 @@ I work at the intersection of artificial intelligence and the life sciences, wit
 
 **Protein evolution** — modeling relationships among proteins.
 
-**Metagenomics and genome engineering** — discovering and studying biological systems across genomic data.
+**Metagenomics** — biological discovery through analysis of metagenomic data.
 
-**Methods** — bioinformatics, phylogenetic analysis, machine learning, and structural biology.
+**Gene editing** — discovery of novel CRISPR-Cas and other bacterial immune systems.
+
+**Structural biology** — using cryo-EM for structural characterization, with limited exposure to cryo-ET and cryo-FIB.
+
+**Methods** — bioinformatics, computational biology, machine learning, structural biology, and phylogenetic analysis.
 
 ## Education
 
